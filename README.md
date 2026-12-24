@@ -19,7 +19,7 @@ The primary goal is to demystify the "black box" of Machine Learning by manually
 ## In Progress
 
 *   **PCA**
-*   **documents for MLP and Gradient Boosting**
+*   **documents for MLP**
 
 ## Resource
 * Hastie, T., Tibshirani, R., & Friedman, J. (2009). *The Elements of Statistical Learning*. Springer.
