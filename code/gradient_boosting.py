@@ -1,5 +1,5 @@
 import numpy as np
-from decision_tree import DecisionTreeRegressor
+from decision_tree_optimized import DecisionTreeRegressor
 
 class BaseGradientBoosting():
     def __init__(self, n_estimators=100, learning_rate=0.1, max_depth=3, n_classes=1):

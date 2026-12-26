@@ -1,5 +1,5 @@
 import numpy as np
-from decision_tree import DecisionTreeClassifier, DecisionTreeRegressor
+from decision_tree_optimized import DecisionTreeClassifier, DecisionTreeRegressor
 
 class BaseRandomForest():
     def __init__(self, n_trees = 10, max_depth = 8, max_features="sqrt"):
