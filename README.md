@@ -1,6 +1,6 @@
 # Machine Learning from Scratch
 
-This repository contains NumPy implementations of fundamental Machine Learning algorithms built entirely from scratch. 
+This repository contains NumPy implementations of fundamental Machine Learning algorithms built entirely from scratch (for learning purpose). 
 
 The primary goal is to demystify the "black box" of Machine Learning by manually programming the underlying mathematics, optimization algorithms, and data structures, without relying on high-level frameworks like Scikit-Learn.
 
@@ -14,7 +14,7 @@ The primary goal is to demystify the "black box" of Machine Learning by manually
 
 ## Structure 
 * [`docs/`](./docs/) contains mathematical reports and documentation for each algorithm.
-* [`code/`](./code/) contains Python implementations.
+* [`src/`](./src/) contains Python implementations.
 * [`benchmarks/`](./benchmarks/) contains runtime benchmark scripts and comparison plots.
 * [`demos.ipynb`](./demos.ipynb) showcases usage examples for the implemented algorithms.
   
@@ -53,10 +53,11 @@ Comparison across `50` runs on synthetic 2D Gaussian blobs (`n=800`, `k=8`, `see
 
 *`kmeans++` spends more time in initialization (`0.80 ms` vs. `0.07 ms`), but halves the number of Lloyd iterations (`4.72` vs. `9.58`), making total `fit()` faster overall while more than doubling the rate of reaching the optimal clustering.*
 
-## In Progress
+### From Scratch vs. scikit-learn
 
-*   **PCA**
-*   **documentation for MLP**
+Comparison of every implemented model against its `scikit-learn` counterpart with matched hyperparameters (`seed=42`; `RandomForest` and `KMeans` averaged over `10` seeds). Full reproducible notebook: [`benchmarks/benchmark_sklearn.ipynb`](./benchmarks/benchmark_sklearn.ipynb).
+
+![From Scratch vs scikit-learn Benchmark](./benchmarks/benchmark_sklearn.png)
 
 ## Resource
 * Hastie, T., Tibshirani, R., & Friedman, J. (2009). *The Elements of Statistical Learning*. Springer.
