@@ -13,8 +13,8 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
-# Allow importing from ../code regardless of current working directory
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "code"))
+# Allow importing from ../src regardless of current working directory
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 from kmeans import KMeans
 
 
@@ -100,7 +100,7 @@ def run_benchmark(X: np.ndarray) -> dict:
         models = []
 
         for run_idx in range(N_RUNS):
-            # Seed global NumPy RNG because code/kmeans.py uses np.random.choice
+            # Seed global NumPy RNG because src/kmeans.py uses np.random.choice
             np.random.seed(SEED + run_idx)
 
             model = TimedKMeans(n_clusters=N_CLUSTERS, max_iter=MAX_ITER, init=init)
